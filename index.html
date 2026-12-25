@@ -403,6 +403,8 @@
             text-align: center;
             line-height: 1.25;
         }
+        .pub-item.pub-item-venue-long { padding-left: 186px; }
+        .pub-item.pub-item-venue-long .pub-venue { width: 156px; }
         .pub-links {
             display: flex;
             gap: 10px;
@@ -560,6 +562,8 @@
                 margin: 0 0 7px;
                 text-align: left;
             }
+            .pub-item.pub-item-venue-long { padding-left: 0; }
+            .pub-item.pub-item-venue-long .pub-venue { width: auto; }
             .pub-item:hover {
                 transform: none;
                 box-shadow: none;
@@ -837,20 +841,6 @@
             </div>
         </div>
 
-     <div class="pub-item" data-area="assistant" data-sub="Memory Reliability &amp; Auditing">
-      <div class="pub-title"><a href="https://arxiv.org/abs/2608.04574" target="_blank">When Memory Lies: An Empirical Study of Spatial Memory Staleness in VLM Agents</a></div>
-      <div class="pub-meta">
- <span class="pub-venue">Preprint 2026</span>
-     <strong>Yushi Sun</strong>*, Yanjie Zhang*
-            </div>
-     <div class="pub-links">
-      <a href="https://arxiv.org/abs/2608.04574" target="_blank">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-       Paper
-    </a>
-     </div>
-      </div>
-
         <div class="pub-item" data-area="assistant" data-sub="Long-Horizon Memory Systems">
             <div class="pub-title"><a href="https://arxiv.org/abs/2607.00394" target="_blank">When Classic Cache Policies Fail: Learning-Augmented Replacement for Semantic Retrieval Buffers</a></div>
             <div class="pub-meta">
@@ -927,6 +917,20 @@
 
         <!-- Published -->
         <h3 class="pub-group-title" style="font-size:14px; color:var(--text-tertiary); margin: 28px 0 16px; font-weight:500; text-transform:uppercase; letter-spacing:0.06em;">Published</h3>
+
+        <div class="pub-item pub-item-venue-long" data-area="assistant" data-sub="Memory Reliability &amp; Auditing">
+            <div class="pub-title"><a href="https://arxiv.org/abs/2608.04574" target="_blank">When Memory Lies: An Empirical Study of Spatial Memory Staleness in VLM Agents</a></div>
+            <div class="pub-meta">
+                <span class="pub-venue">AAAI 2027 MultiRobust Workshop</span>
+                <strong>Yushi Sun</strong>*, Yanjie Zhang*
+            </div>
+            <div class="pub-links">
+                <a href="https://arxiv.org/abs/2608.04574" target="_blank">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                    Paper
+                </a>
+            </div>
+        </div>
 
         <div class="pub-item" data-area="assistant" data-sub="Memory Reliability &amp; Auditing">
             <div class="pub-title"><a href="https://arxiv.org/abs/2608.04570" target="_blank">The Personalization Mirage: How LLMs Fabricate User Profiles, and Why Self-Monitoring Misleads</a></div>
@@ -1218,7 +1222,7 @@
 <!-- Last Updated -->
 <div class="container">
     <div class="visitor-counter">
-        <div>Last updated Dec 17, 2026</div>
+        <div>Last updated Dec 25, 2026</div>
     </div>
 </div>
 
